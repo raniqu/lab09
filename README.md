@@ -6,7 +6,7 @@
 ## Dockerfile
 
 ```
-arina@debian:~/raniqu/workspace/lab08$ cat Dockerfile
+arina@debian:~/raniqu/workspace/lab09$ cat Dockerfile
 FROM ubuntu:18.04
 
 RUN apt update
@@ -34,11 +34,11 @@ ENTRYPOINT ["./demo"]
 ## Сборка образа
 
 ```
-arina@debian:~/raniqu/workspace/lab08$ docker build -t logger .
+arina@debian:~/raniqu/workspace/lab09$ docker build -t logger .
 ```
 
 ```
-arina@debian:~/raniqu/workspace/lab08$ docker images
+arina@debian:~/raniqu/workspace/lab09$ docker images
                                                                                   i Info →   U  In Use
 IMAGE           ID             DISK USAGE   CONTENT SIZE   EXTRA
 logger:latest   2b82ff2ddae2        691MB          189MB

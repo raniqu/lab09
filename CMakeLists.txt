@@ -52,3 +52,10 @@ target_link_libraries(demo print)
 install(TARGETS demo RUNTIME DESTINATION bin)
 
 include(CPackConfig.cmake)
+
+include(InstallRequiredSystemLibraries)
+set(CPACK_PACKAGE_NAME "print")
+set(CPACK_PACKAGE_VERSION "0.1.0.0")
+set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "Static C++ library for printing")
+set(CPACK_GENERATOR "TGZ")
+include(CPack)
